@@ -1,0 +1,134 @@
+/* ---------- Global Styles ---------- */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 1;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 100px auto;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+    background: rgba(0,0,0,0.4);
+    border-radius: 15px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    position: fixed;
+    top: 0; left:0; right:0;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+    z-index: 2;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+.navbar a:hover { color: #00c3ff; }
+
+/* ---------- Buttons ---------- */
+.btn {
+    background: #00c3ff;
+    padding: 10px 15px;
+    border: none;
+    color: #fff;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.btn:hover { background: #009fd3; }
+
+/* ---------- Music Player ---------- */
+.player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.track-info img {
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.controls button {
+    padding: 10px 15px;
+    margin: 0 5px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    background: #00c3ff;
+    color: #fff;
+}
+.controls button:hover { background: #009fd3; }
+
+/* Seek Bar */
+.seek-bar {
+    width: 80%;
+    height: 8px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+}
+.progress {
+    height: 100%;
+    width: 0;
+    background: #00c3ff;
+    border-radius: 5px;
+    transition: width 0.1s linear;
+}
+
+/* Playlist */
+.playlist {
+    margin-top: 30px;
+}
+.playlist div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.1);
+    margin-bottom: 10px;
+}
+.playlist div:hover { background: rgba(0,195,255,0.2); }
+.playlist img { width: 50px; border-radius: 5px; }
+
+/* ---------- Library Page ---------- */
+.library div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+.library img { width: 60px; border-radius: 5px; }
+
+/* ---------- About Page ---------- */
+.about-content {
+    text-align: center;
+    line-height: 1.6;
+}
